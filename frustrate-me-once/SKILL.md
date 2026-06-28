@@ -7,7 +7,7 @@ description: Detect repeated user frustration, repeated corrections, missed sour
 
 ## Principle
 
-Turn one frustration into a durable operating rule. Do not just apologize or patch the immediate issue. Identify the repeated failure mode, propose a prevention mechanism at the right enforcement tier, get confirmation, then implement and verify it. The user should have to frustrate you with a given mistake exactly **once**.
+Turn one frustration into a durable operating rule. Do not just apologize or patch the immediate issue. Identify the repeated failure mode, propose a prevention mechanism at the right enforcement tier, get confirmation, then implement and verify it. You should never make the user correct you for the same mistake **twice**.
 
 ## Default Shape
 
