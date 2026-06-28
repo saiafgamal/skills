@@ -1,0 +1,4 @@
+interface:
+  display_name: "Frustrate Me Once"
+  short_description: "Turn one frustration into a guardrail."
+  default_prompt: "Use $frustrate-me-once to inspect this conversation and related prior sessions, identify what I had to repeat or what frustrated me, and propose permanent guardrails for my confirmation before changing anything."
