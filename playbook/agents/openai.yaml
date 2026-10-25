@@ -1,0 +1,4 @@
+interface:
+  display_name: "Playbook"
+  short_description: "Turn a workflow into a reusable playbook."
+  default_prompt: "Use $playbook to turn the workflow in this conversation into a step-by-step playbook, save it in this project, and save a copy in my playbook collection folder."
